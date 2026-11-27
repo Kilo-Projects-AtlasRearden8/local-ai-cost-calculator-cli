@@ -1,0 +1,6 @@
+Problem: People who run LLMs on home hardware cannot easily tell whether running locally actually saves money versus a cloud API once hardware amortization and electricity are counted. Real example: an author runs a 7B model on an RTX 3060 (12 GB VRAM) around the clock to summarize book drafts, assuming local is free, when cloud pricing at $0.75 per 1M tokens may be cheaper after power and GPU depreciation are included.
+Who: Beginner AI users, authors, and small-business owners running local LLMs on home PCs, especially readers of Asdale Dynamics' beginner-friendly AI guides.
+Today: They guess or manually stitch together spreadsheets of GPU wattage, electricity rates, model VRAM, tokens per second, and cloud per-token pricing; it is error-prone and leaves hardware running unnecessarily.
+Alternatives: Cloud provider pricing calculators (show only cloud cost, ignore local hardware and electricity) and general electricity cost calculators (do not account for token throughput or model VRAM requirements).
+Why this wins: One CLI combines local GPU cost amortization, electricity, VRAM fit, tokens-per-second throughput, and cloud per-token pricing into a break-even recommendation, with local JSON storage and no API keys required.
+VERDICT: BUILD
