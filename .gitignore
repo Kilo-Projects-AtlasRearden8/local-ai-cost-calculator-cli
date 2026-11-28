@@ -1,4 +1,9 @@
-*.pyc
-__pycache__/
-*.egg-info/
 
+*.egg-info/
+*.pyc
+.env
+.env.*
+.venv/
+__pycache__/
+dist/*.tmp
+node_modules/
